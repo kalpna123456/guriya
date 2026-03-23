@@ -1,0 +1,123 @@
+*{
+    margin: 0;padding: 0;box-sizing: border-box;font-family: Arial, sans-serif;
+}
+header{
+    display: flex;align-items: center;justify-content: space-between;background-color:#ffcc80;padding: 20px 60px;
+}
+header span{
+    font-size: 18px;
+}
+.logo{
+    font: size 24px ;font-style: italic;
+}
+.sec-part{
+    background-color: #fff3e0;padding: 50px;text-align: center;
+}
+.sec-part h1{
+    font-size: 40px;
+}
+.sec-part p{
+    color: #555;font-size: 18px;
+}
+.second-sec{
+    display: flex;align-items: center;justify-content: center;flex-wrap: wrap;
+}
+.second-sec{
+    text-align: center;
+}
+.second-sec-img{
+    border: 1px solid silver;border-radius: 5px;padding: 10px 10px;background-color: #fff3e0;margin: 30px;
+}
+.second-sec-img img{
+    width: 200px;border-radius: 5px;height: 200px;
+}
+.second-sec h3{
+    margin: 5px 0px;
+}
+.second-sec p{
+    font-size: 18px;margin-bottom: 8px;
+}
+.second-sec .sec-btn{
+    padding: 10px 18px;border-radius: 5px;color: white;border: none;background-color: orange;cursor: pointer;transition: 0.3s;
+}
+.second-sec .sec-btn:hover{
+  background-color: #fb8c00;}
+footer{
+     background-color: #ffe0b2;padding: 30px;
+
+}
+.footer-btn{
+    padding: 10px 20px;border: none;border-radius: 5px;color: white; background-color: #25d366;font-size: 16px;cursor: pointer;
+}
+.footer-btn:hover{
+ background-color: #128c7e;
+}
+/* ============================= */
+/* 📱 Tablet View (max 992px) */
+/* ============================= */
+@media (max-width: 992px) {
+
+    header{
+        padding: 20px;
+    }
+
+    .sec-part h1{
+        font-size: 32px;
+    }
+
+    .second-sec{
+        justify-content: center;
+    }
+
+    .second-sec-img{
+        margin: 20px;
+    }
+}
+
+/* ============================= */
+/* 📱 Mobile View (max 600px) */
+/* ============================= */
+@media (max-width: 600px) {
+
+    header{
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .sec-part{
+        padding: 30px 15px;
+    }
+
+    .sec-part h1{
+        font-size: 24px;
+    }
+
+    .sec-part p{
+        font-size: 16px;
+    }
+
+    .second-sec{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .second-sec-img{
+        width: 90%;
+        margin: 15px 0;
+    }
+
+    .second-sec-img img{
+        width: 100%;
+        height: auto;
+    }
+
+    footer{
+        text-align: center;
+    }
+
+    .footer-btn{
+        width: 100%;
+        margin-top: 10px;
+    }
+}

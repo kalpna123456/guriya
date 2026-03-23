@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Bag Website</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h2>Guriya </h2></div>
+        <div><h2>Bag & Bracelet Collection</h2></div>
+        <div>
+           🛒 <span id="countNum">0</span>
+        </div>
+    </header>
+    <section class="first-sec">
+        <div class="sec-part">
+        <h1>welcome</h1>
+        <p>"Stylish Bags & Elegant Bracelets for You"</p>
+        </div>
+    </section>
+    <section class="second-sec">
+        <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./bag 1.jpeg" alt="" class="">           
+                <h3>Hand Bag</h3>
+                <p>Rs 300</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./bag 2.jpeg" alt="" class="">           
+                <h3>Hand Bag</h3>
+                <p>Rs 200</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./bag 3.jpeg" alt="" class="">           
+                <h3>Hand Bag</h3>
+                <p>Rs 250</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./bag 4.jpeg" alt="" class="">           
+                <h3>Hand Bag</h3>
+                <p>Rs 350</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./braslate 1.jpeg" alt="" class="">           
+                <h3>Bracelet</h3>
+                <p>Rs 200</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./braslate 2.jpeg" alt="" class="">           
+                <h3>Bracelet</h3>
+                <p>Rs 100</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./braslate 3.jpeg" alt="" class="">           
+                <h3>Bracelet</h3>
+                <p>Rs 150</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+         <!-- img part oder know -->
+        <div class="second-sec-img">
+            <img src="./braslate 4.jpeg" alt="" class="">           
+                <h3>Bracelet</h3>
+                <p>Rs 180</p>
+                <button class="sec-btn" onclick="myClick(this)">Add To Cart</button>
+        </div>
+    </section>
+    <!-- footer  -->
+     <footer>
+        <div>
+            <h2>Your Order</h2><br>
+             <div id="orderList"></div>
+            <h3>Total : Rs<span id="total"> 0</span></h3>
+            
+            <button class="footer-btn" onclick="orderWhatsApp()">Order on whatsApp</button>
+        </div>
+     </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
